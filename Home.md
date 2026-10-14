@@ -2,4 +2,4 @@ I had a problem with displaying videos with dark scenes. The default gamma of th
 
 After placing the utility in an appropriate directory (like ~/bin), try the utility in a terminal window. It will output debug messages if all is not in proper order. 
 
-After everything checks out via the terminal, you can use pyinstaller to compile the python script into an executable.
+After everything checks out via the terminal, you can use **pyinstaller** to compile the python script into an executable.
