@@ -3,3 +3,5 @@ I had a problem with displaying videos with dark scenes. The default gamma of th
 After placing the **switch_gamma.py** script in an appropriate directory (like ~/bin), try the **switch_gamma.py** script in a terminal window. It will output debug messages if all is not in proper order. 
 
 After everything checks out via the terminal, you can use **pyinstaller** to compile the python script into an executable.
+
+Update: added a third gamma setting. Gamma will switch 1.0 to 1.3 to 1.5 and then back to 1.0
